@@ -19,7 +19,7 @@
 }:
 
 let
-  version = "1.14.33";
+  version = "1.18.4";
 
   # Shell wrapper to work around Tauri sidecar spawning (see script for details)
   shellWrapper = ./scripts/tauri-shell-wrapper.sh;
@@ -36,7 +36,7 @@ let
 
   hashes = {
     "linux-amd64" = "sha256-gU1ynOMCvvX7IFO508sM2gH8EeFLqW942YyRmja6FTQ=";
-    "linux-arm64" = "sha256-QiNdPUdAW4XG8jVBPJco9KN5+R8d0TfonHoDR6b3ecw=";
+    "linux-arm64" = "sha256-Cb0r6ZUbpaejM9uBjeSVJO3GyY/tzKINE6Sg8cbFueE=";
     "darwin-x64" = "sha256-WF5sagl+nbUEr3VsNNJmxSCCJUA00w2ppJP41jH7Vco=";
     "darwin-aarch64" = "sha256-0VvOhM6EMLqsivoHW8ZIFV2psUIlY/JDOhkLWM6zbAU=";
   };
