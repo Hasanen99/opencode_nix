@@ -18,7 +18,7 @@
 }:
 
 let
-  version = "1.18.4";
+  version = "2.6.7";
 
   # Platform mapping: Nix system -> OpenCode release target
   platformMap = {
