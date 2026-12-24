@@ -1,9 +1,9 @@
 name: Auto-update OpenCode version
 
 on:
-  schedule:
-    # Check for updates every hour
-    - cron: "0 2 * * *"
+  # schedule:
+  #   # Check for updates every hour
+  #   - cron: "0 2 * * *"
   workflow_dispatch:
 
 permissions:
